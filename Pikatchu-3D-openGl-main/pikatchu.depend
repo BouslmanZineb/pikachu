@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1763746157 source:/home3/wg203076/Desktop/Synthese_image/pikatchu/pikatchu.cpp
+	<cstdio>
+	<cstdlib>
+	<GL/glut.h>
+	<cmath>
+	<GL/freeglut.h>
+	<jpeglib.h>
+	<jerror.h>
+
